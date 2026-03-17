@@ -19,6 +19,9 @@ Thumbs.db
 # Ignore test output
 *.test.js.snap
 
+# Ignore root node_modules
+/node_modules/
+
 # Ignore backend node_modules
 /backend/node_modules/
 
